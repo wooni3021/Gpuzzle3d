@@ -3,6 +3,10 @@
     "playwright": {
       "command": "npx",
       "args": ["@playwright/mcp@latest"]
+    },
+    "unity-editor-mcp": {
+      "command": "npx",
+      "args": ["-y", "unity-editor-mcp"]
     }
   }
 }
